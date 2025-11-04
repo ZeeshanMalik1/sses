@@ -1,0 +1,128 @@
+.gallery-page {
+  min-height: 80vh;
+margin: auto;
+  background: linear-gradient(00deg,black,rgb(9, 9, 75),black);
+}
+.gallerySlogan{
+  font-size: x-large;
+  /* position: relative;
+  bottom: 33px; */
+  margin: auto;
+  justify-self: center;
+  position: relative;
+  bottom: 33px;
+  color: #fff;
+}
+.gallery-page .page-container {
+  padding: 100px 20px 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gallery-page .section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #fff;
+  text-align: center;
+}
+
+.gallery-page .masonry-grid {
+  columns: 4 200px;
+  column-gap: 20px;
+  padding: 0 10px;
+}
+
+.gallery-page .masonry-item {
+  break-inside: avoid;
+  margin-bottom: 20px;
+}
+
+.gallery-page .image-container {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.gallery-page .image-container img {
+  width: 100%;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.gallery-page .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  padding: 20px;
+}
+
+.gallery-page .caption {
+  color: white;
+  text-align: center;
+  font-size: 1rem;
+  transform: translateY(20px);
+  transition: transform 0.3s ease;
+}
+
+/* Hover Effects */
+.gallery-page .image-container:hover img {
+  transform: scale(1.1);
+}
+
+.gallery-page .image-container:hover .overlay {
+  opacity: 1;
+}
+
+.gallery-page .image-container:hover .caption {
+  transform: translateY(0);
+}
+.gallery-toggle-buttons {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.toggle-btn {
+  padding: 0.7rem 1.5rem;
+  border: 2px solid #1c398e;
+  background: transparent;
+  color: #1c398e;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn.active,
+.toggle-btn:hover {
+  background: #1c398e;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .gallery-page .masonry-grid {
+    columns: 2 180px;
+  }
+  
+  .gallery-page .section-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-page .masonry-grid {
+    columns: 1 180px;
+  }
+}

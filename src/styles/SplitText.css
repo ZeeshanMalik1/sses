@@ -1,0 +1,27 @@
+
+@media (max-width: 900px) {
+
+  h1 {
+    font-size: 2rem;
+  }
+h4{
+    font-size: smaller;
+}
+p{
+    font-size: smaller;
+}
+  .contact-page .map-container {
+    height: 250px;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-page .map-container {
+    height: 200px;
+  }
+
+  .contact-page .info-card {
+    padding: 25px;
+  }
+}

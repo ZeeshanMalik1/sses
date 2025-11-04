@@ -1,0 +1,88 @@
+.manage-carousel {
+  padding: 2rem;
+}
+
+.carousel-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.carousel-header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #2c5be7;
+}
+
+.carousel-header p {
+  color: #666;
+}
+
+.upload-section {
+  max-width: 600px;
+  margin: 0 auto 3rem;
+  padding: 2rem;
+  background: rgba(44, 91, 231, 0.05);
+  border-radius: 8px;
+  border: 2px dashed rgba(44, 91, 231, 0.2);
+}
+
+.images-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.image-card {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.image-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.image-actions {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.image-card:hover .image-actions {
+  opacity: 1;
+}
+
+.delete-button {
+  background: #ff4747;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.delete-button:hover {
+  background: #ff3333;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+  font-size: 1.2rem;
+  color: #666;
+}

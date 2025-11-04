@@ -1,0 +1,41 @@
+.image-upload-container {
+  margin-bottom: 1rem;
+}
+
+.image-upload-label {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #3498db;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.image-upload-label:hover {
+  background-color: #2980b9;
+}
+
+.image-upload-input {
+  display: none;
+}
+
+.image-preview {
+  margin-top: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 0.5rem;
+  max-width: 300px;
+}
+
+.image-preview img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.upload-loading {
+  margin-top: 0.5rem;
+  color: #666;
+  font-style: italic;
+}
